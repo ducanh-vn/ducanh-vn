@@ -19,8 +19,6 @@
 
 ## 👨‍💻 Về mình
 
-## 👨‍💻 Về mình
-
 <table>
 <tr>
 <td width="62%" valign="top">
