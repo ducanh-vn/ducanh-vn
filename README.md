@@ -133,13 +133,6 @@ Nền tảng viết & chia sẻ bài viết hoàn chỉnh theo kiến trúc **cl
   <img src="https://streak-stats.demolab.com?user=ducanh-vn&hide_border=true&background=0d1117&stroke=30363d&ring=e6edf3&fire=e6edf3&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=e6edf3&sideLabels=8b949e&dates=8b949e" height="165" alt="GitHub Streak" />
 </div>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ducanh-vn/ducanh-vn/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/ducanh-vn/ducanh-vn/output/github-snake.svg" alt="Contribution snake" />
-  </picture>
-</div>
-
 <!-- ═══════════════════════════════  FOOTER  ═══════════════════════════════ -->
 
 <div align="center">
