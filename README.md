@@ -1,4 +1,4 @@
-<!-- ═══════════════════════════════  HERO  ═══════════════════════════════ -->
+  <!-- ═══════════════════════════════  HERO  ═══════════════════════════════ -->
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=200&section=header&text=Nguy%E1%BB%85n%20%C4%90%E1%BB%A9c%20Anh&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Fullstack%20Developer%20%E2%80%A2%20TypeScript%20%E2%80%A2%20React%20%E2%80%A2%20Node.js&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Nguyễn Đức Anh — Fullstack Developer" />
@@ -127,14 +127,10 @@ Nền tảng viết & chia sẻ bài viết hoàn chỉnh theo kiến trúc **cl
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ducanh-vn&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=3b82f6&icon_color=3b82f6" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ducanh-vn&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=3b82f6" height="165" alt="Top Languages" />
+  <img src="./profile/stats.svg" height="165" alt="GitHub Stats" />
+  <img src="./profile/top-langs.svg" height="165" alt="Top Languages" />
   <br/>
-  <img src="https://streak-stats.demolab.com?user=ducanh-vn&theme=tokyonight&hide_border=true&background=0d1117&ring=3b82f6&fire=3b82f6&currStreakLabel=3b82f6" height="165" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ducanh-vn&bg_color=0d1117&color=94a3b8&line=3b82f6&point=ffffff&area=true&area_color=1e3a8a&hide_border=true" width="100%" alt="Contribution graph" />
+  <img src="https://streak-stats.demolab.com?user=ducanh-vn&hide_border=true&background=0d1117&stroke=30363d&ring=e6edf3&fire=e6edf3&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=e6edf3&sideLabels=8b949e&dates=8b949e" height="165" alt="GitHub Streak" />
 </div>
 
 <div align="center">
