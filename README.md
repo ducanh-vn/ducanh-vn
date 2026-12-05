@@ -19,19 +19,32 @@
 
 ## 👨‍💻 Về mình
 
-```ts
-const ducAnh: Engineer = {
-  role:       "Fullstack Developer",
-  location:   "Việt Nam 🇻🇳",
-  focus:      ["Frontend Architecture", "RESTful API", "Realtime", "AI-powered features"],
-  stack:      { lang: ["TypeScript", "JavaScript", "PHP"], fe: ["React", "Next.js"], be: ["Node.js", "Express"] },
-  learning:   ["Clean Architecture", "Performance Optimization", "System Design"],
-  principles: ["Type-safe trước, tối ưu sau", "Code dễ đọc > code thông minh", "UX cho mọi người — kể cả người cao tuổi"],
-  openTo:     "Cơ hội hợp tác & dự án thú vị 🤝",
-};
-```
+## 👨‍💻 Về mình
 
-> Mình thích những sản phẩm **giải quyết vấn đề thật** — từ tìm phòng trọ, chat thời gian thực, đến số hóa quản lý tổ dân phố cho chính quyền cơ sở. Mỗi dự án là một lần thực hành kiến trúc rõ ràng, typing chặt chẽ và trải nghiệm người dùng mượt mà.
+<table>
+<tr>
+<td width="62%" valign="top">
+
+Mình là **Fullstack Developer** yêu thích việc biến những bài toán đời thường thành sản phẩm số gọn gàng, dễ dùng — từ **tìm phòng trọ**, **chat thời gian thực**, đến **số hóa quản lý tổ dân phố** cho chính quyền cơ sở.
+
+- 🎯 **Thế mạnh:** kiến trúc Frontend, thiết kế REST API, tính năng realtime & tích hợp AI
+- 🧱 **Phong cách:** code rõ ràng, type-safe từ database đến giao diện
+- ♿ **Quan tâm:** trải nghiệm dễ tiếp cận cho mọi người, kể cả người cao tuổi
+- 🌱 **Đang học:** Clean Architecture, System Design, tối ưu hiệu năng
+- 🤝 **Sẵn sàng:** hợp tác dự án và cơ hội mới
+
+</td>
+<td width="38%" valign="top" align="center">
+
+<img src="https://img.shields.io/badge/Vai_tr%C3%B2-Fullstack_Developer-2563eb?style=for-the-badge" alt="Role" /><br/>
+<img src="https://img.shields.io/badge/Khu_v%E1%BB%B1c-H%C3%A0_N%E1%BB%99i-1e3a8a?style=for-the-badge" alt="Location" /><br/>
+<img src="https://img.shields.io/badge/Ng%C3%B4n_ng%E1%BB%AF_ch%C3%ADnh-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="Main language" /><br/>
+<img src="https://img.shields.io/badge/Framework-React_%2F_Next.js-0f172a?style=for-the-badge&logo=react&logoColor=61DAFB" alt="Framework" /><br/>
+<img src="https://img.shields.io/badge/Tr%E1%BA%A1ng_th%C3%A1i-S%E1%BA%B5n_s%C3%A0ng_h%E1%BB%A3p_t%C3%A1c-16a34a?style=for-the-badge" alt="Status" />
+
+</td>
+</tr>
+</table>
 
 <!-- ═══════════════════════════════  PRINCIPLES  ═══════════════════════════════ -->
 
